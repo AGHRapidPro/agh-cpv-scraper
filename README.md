@@ -22,7 +22,7 @@ This 🐍 Python script automates the tracking and processing of `.xls` files fr
 docker run --rm -itd \
 -v ./agh-cpv-scraper:/app/cpv \
 --name agh-cpv-scraper \
-aghrapidpro/agh-cpv-scraper:latest
+ghcr.io/aghrapidpro/agh-cpv-scraper:latest
 ```
 
 ### 🛠️ Building:
@@ -30,8 +30,8 @@ aghrapidpro/agh-cpv-scraper:latest
 ```bash
 docker buildx build \
 --build-arg BUILD_DATE=$(date -u +'%Y-%m-%dT%H:%M:%SZ') \
--t aghrapidpro/agh-cpv-scraper:1.0 \
--t aghrapidpro/agh-cpv-scraper:latest \
+-t ghcr.io/aghrapidpro/agh-cpv-scraper:1.0 \
+-t ghcr.io/aghrapidpro/agh-cpv-scraper:latest \
 --push .
 ```
 
